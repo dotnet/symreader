@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Dependencies>
-  <Source Uri="https://github.com/dotnet/dotnet" Mapping="symreader" Sha="1f64ef47a8bab8b70faef698083e1d7a45dc4146" BarId="340151" />
+  <Source Uri="https://github.com/dotnet/dotnet" Mapping="symreader" Sha="f988e175d6616e5329c65398378e8a3a72fb824a" BarId="345486" />
   <ProductDependencies>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="11.0.0-beta.26555.108">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="11.0.0-beta.26613.109">
       <Uri>https://github.com/dotnet/dotnet</Uri>
-      <Sha>1f64ef47a8bab8b70faef698083e1d7a45dc4146</Sha>
+      <Sha>f988e175d6616e5329c65398378e8a3a72fb824a</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="11.0.0-beta.26555.108">
+    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="11.0.0-beta.26613.109">
       <Uri>https://github.com/dotnet/dotnet</Uri>
-      <Sha>1f64ef47a8bab8b70faef698083e1d7a45dc4146</Sha>
+      <Sha>f988e175d6616e5329c65398378e8a3a72fb824a</Sha>
     </Dependency>
   </ToolsetDependencies>
 </Dependencies>
